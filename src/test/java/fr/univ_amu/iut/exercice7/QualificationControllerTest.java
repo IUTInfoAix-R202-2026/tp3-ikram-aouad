@@ -55,7 +55,7 @@ class QualificationControllerTest {
     return robot.lookup("#choiceBoxVerdict").queryAs(ChoiceBox.class);
   }
 
-  @Disabled("Retire cette annotation pour activer le test")
+  // @Disabled("Retire cette annotation pour activer le test")
   @Test
   @Order(1)
   void le_tableview_est_alimente_par_les_sequences_de_la_nuit(FxRobot robot) {
@@ -78,7 +78,7 @@ class QualificationControllerTest {
         .isEqualTo("(sélectionnez une séquence dans le tableau)");
   }
 
-  @Disabled("Retire cette annotation pour activer le test")
+  // @Disabled("Retire cette annotation pour activer le test")
   @Test
   @Order(3)
   void le_bouton_ecouter_est_desactive_sans_selection_dans_le_tableau(FxRobot robot) {
@@ -88,7 +88,7 @@ class QualificationControllerTest {
         .isTrue();
   }
 
-  @Disabled("Retire cette annotation pour activer le test")
+  // @Disabled("Retire cette annotation pour activer le test")
   @Test
   @Order(4)
   void selectionner_une_sequence_active_le_bouton_ecouter_et_met_a_jour_le_panneau_de_detail(
@@ -106,7 +106,7 @@ class QualificationControllerTest {
         .contains("kHz");
   }
 
-  @Disabled("Retire cette annotation pour activer le test")
+  // @Disabled("Retire cette annotation pour activer le test")
   @Test
   @Order(5)
   void cliquer_sur_ecouter_passe_le_statut_de_la_sequence_selectionnee_a_ecoutee(FxRobot robot) {
@@ -123,7 +123,7 @@ class QualificationControllerTest {
         .isEqualTo("Écoutée");
   }
 
-  @Disabled("Retire cette annotation pour activer le test")
+  // @Disabled("Retire cette annotation pour activer le test")
   @Test
   @Order(6)
   void le_choicebox_de_verdict_propose_ok_douteux_et_a_jeter(FxRobot robot) {
@@ -133,7 +133,7 @@ class QualificationControllerTest {
         .containsExactly("OK", "Douteux", "À jeter");
   }
 
-  @Disabled("Retire cette annotation pour activer le test")
+  // @Disabled("Retire cette annotation pour activer le test")
   @Test
   @Order(7)
   void le_label_de_verdict_global_affiche_a_saisir_au_demarrage(FxRobot robot) {
@@ -143,7 +143,7 @@ class QualificationControllerTest {
         .isEqualTo("Verdict global : (à saisir)");
   }
 
-  @Disabled("Retire cette annotation pour activer le test")
+  // @Disabled("Retire cette annotation pour activer le test")
   @Test
   @Order(8)
   void cliquer_sur_enregistrer_verdict_alimente_le_modele_et_met_a_jour_le_label(FxRobot robot) {
@@ -157,7 +157,7 @@ class QualificationControllerTest {
         .isEqualTo("Verdict global : Douteux");
   }
 
-  @Disabled("Retire cette annotation pour activer le test")
+  // @Disabled("Retire cette annotation pour activer le test")
   @Test
   @Order(9)
   void la_zone_de_commentaire_est_liee_au_modele_de_maniere_bidirectionnelle(FxRobot robot) {
